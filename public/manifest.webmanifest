@@ -1,0 +1,24 @@
+{
+  "name": "SQuaD RooM",
+  "short_name": "SQuaD RooM",
+  "description": "روم‌های بازی، چت و ویس چت برای هم‌تیمی‌ها",
+  "lang": "fa",
+  "dir": "rtl",
+  "id": "/app",
+  "start_url": "/app",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#07060d",
+  "theme_color": "#07060d",
+  "categories": ["games", "social"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "پیام‌های شخصی", "url": "/messages", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "تیکت‌ها", "url": "/tickets", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

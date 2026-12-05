@@ -1,0 +1,15 @@
+# Alternative to pm2.   cp deploy/squad-room.service /etc/systemd/system/ && systemctl enable --now squad-room
+[Unit]
+Description=SQuaD RooM
+After=network.target
+
+[Service]
+WorkingDirectory=/opt/squad-room
+ExecStart=/usr/bin/node --env-file-if-exists=.env server.js
+Restart=always
+RestartSec=3
+User=www-data
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=multi-user.target

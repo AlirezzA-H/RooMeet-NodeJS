@@ -1,0 +1,6 @@
+node_modules/
+data.db*
+.session_secret
+.env
+logs/
+.vapid_keys.json

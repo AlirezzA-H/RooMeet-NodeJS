@@ -1,0 +1,4 @@
+# Caddy gets the HTTPS certificate by itself and handles WebSocket and forwarded headers automatically.
+your-domain.com {
+    reverse_proxy 127.0.0.1:3000
+}

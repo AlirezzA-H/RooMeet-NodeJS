@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SQuaD RooM</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/theme.js"></script>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#07060d">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="SQuaD RooM">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="logo" href="/app" aria-label="SQuaD RooM" title="SQuaD RooM"></a>
+      <nav class="nav">
+        <span class="chip" title="کاربران آنلاین"><i class="live"></i><b data-online>۰</b> آنلاین</span>
+        <span class="who" id="who"></span>
+        <a class="btn btn-sm" id="tickets-link" href="/tickets" title="پشتیبانی و تیکت‌ها" aria-label="پشتیبانی و تیکت‌ها">🎫</a>
+        <a class="btn btn-sm" id="settings-link" href="/settings" title="تنظیمات شخصی‌سازی" aria-label="تنظیمات شخصی‌سازی">⚙</a>
+        <button class="btn btn-sm" id="notif-btn" type="button" title="نوتیفیکیشن پیام و ورود به رومت (وقتی داخل اون روم نیستی)" aria-label="نوتیفیکیشن روم‌ها">🔔</button>
+        <button class="btn btn-sm" id="afk-btn" type="button" title="وضعیت AFK برای همه‌ی اعضای رومت نمایش داده می‌شود" aria-label="وضعیت AFK">💤</button>
+        <button class="btn btn-sm" id="lite-btn" type="button" title="حالت سبک: بدون انیمیشن و محو‌سازی، مناسب سیستم ضعیف" aria-label="حالت سبک">🍃</button>
+        <button class="btn btn-sm" id="logout" type="button" title="خروج از حساب" aria-label="خروج از حساب">🚪</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Stays on screen on every page while you are in a voice room -->
+  <div class="voice-bar" id="voice-bar" hidden>
+    <div class="wrap">
+      <span class="mic mic--idle" id="vb-mic"></span>
+      <span>در ویس: <b id="vb-name"></b></span>
+      <span class="voice-problem" id="vb-problem" hidden></span>
+      <span class="grow"></span>
+      <button class="btn btn-sm" id="vb-mute" type="button">میوت</button>
+      <a class="btn btn-sm" id="vb-room" href="/app">برو به روم</a>
+      <button class="btn btn-sm btn-danger" id="vb-leave" type="button">قطع ویس</button>
+    </div>
+  </div>
+
+  <main class="page wrap" id="view"></main>
+
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <a class="logo" href="/app">SQuaD <b>RooM</b></a>
+      <nav class="foot-links" aria-label="پیوندهای پایین صفحه"><a href="/app">لابی</a><a href="/dashboard">داشبورد</a><a href="/status">وضعیت سرور</a><a href="mailto:support@squadroom.ir">پشتیبانی: <bdi dir="ltr">support@squadroom.ir</bdi></a></nav>
+      <span class="foot-note">نسخه بتا</span>
+    </div>
+  </footer>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/pwa.js"></script>
+  <script src="/js/voice.js"></script>
+  <script src="/js/shell.js"></script>
+  <script src="/js/views/lobby.js"></script>
+  <script src="/js/views/room.js"></script>
+  <script src="/js/views/dashboard.js"></script>
+  <script src="/js/views/profile.js"></script>
+  <script src="/js/views/admin.js"></script>
+  <script src="/js/views/settings.js"></script>
+  <script src="/js/views/tickets.js"></script>
+  <script src="/js/views/friends.js"></script>
+  <script src="/js/views/messages.js"></script>
+</body>
+</html>

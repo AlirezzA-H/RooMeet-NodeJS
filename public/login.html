@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ورود | SQuaD RooM</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/theme.js"></script>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#07060d">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="SQuaD RooM">
+</head>
+<body>
+  <main class="auth-page">
+    <div class="auth-box">
+      <a class="logo" href="/">SQuaD <b>RooM</b></a>
+      <h1 style="margin-top:1rem">ورود</h1>
+      <p class="sub">نام کاربری یا ایمیل و رمز عبورت را وارد کن.</p>
+      <form id="form" data-kind="login" novalidate>
+        <div class="field"><label for="login">نام کاربری یا ایمیل</label><input id="login" name="login" type="text" autocomplete="username" required></div>
+        <div class="field"><label for="password">رمز عبور</label><input id="password" name="password" type="password" autocomplete="current-password" required></div>
+        <button class="btn btn-primary" style="width:100%" type="submit">ورود</button>
+      </form>
+      <div class="auth-links"><a href="/forgot">رمز را فراموش کرده‌ام</a><a href="/register">ساخت حساب</a></div>
+    </div>
+  </main>
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <a class="logo" href="/">SQuaD <b>RooM</b></a>
+      <nav class="foot-links" aria-label="پیوندهای پایین صفحه"><a href="/">صفحه اصلی</a><a href="/login">ورود</a><a href="/register">ثبت‌نام</a><a href="/status">وضعیت سرور</a><a href="mailto:support@squadroom.ir">پشتیبانی: <bdi dir="ltr">support@squadroom.ir</bdi></a></nav>
+      <span class="foot-note">نسخه بتا</span>
+    </div>
+  </footer>
+  <script src="/js/common.js"></script>
+  <script src="/js/auth.js"></script>
+  <script src="/js/pwa.js"></script>
+</body>
+</html>
